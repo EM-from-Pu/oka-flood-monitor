@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:04:02.265993+00:00",
+  "generated_at": "2026-11-30T01:06:29.275238+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Таруса пик 30.11, волна 30.11–2.12",
+      "value": "Таруса пик 01.12, волна 1.12–3.12",
       "color": "#10b981"
     },
     "weather": {
@@ -55,99 +55,99 @@
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": 10.3,
-        "peak_discharge": 10.2,
-        "peak_date": "2026-11-30",
-        "trend_arrow": "↓",
-        "flood_ratio": 0.94,
+        "current_discharge": 10.2,
+        "peak_discharge": 10.0,
+        "peak_date": "2026-12-01",
+        "trend_arrow": "→",
+        "flood_ratio": 0.96,
         "wave_arrival": {
-          "earliest": "2026-12-05",
-          "latest": "2026-12-08"
+          "earliest": "2026-12-06",
+          "latest": "2026-12-09"
         },
         "source_status": "ok"
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 16.3,
-        "peak_discharge": 15.6,
-        "peak_date": "2026-11-30",
+        "current_discharge": 15.6,
+        "peak_discharge": 15.4,
+        "peak_date": "2026-12-01",
         "trend_arrow": "↓",
-        "flood_ratio": 0.98,
+        "flood_ratio": 0.95,
+        "wave_arrival": {
+          "earliest": "2026-12-06",
+          "latest": "2026-12-08"
+        },
+        "source_status": "ok"
+      },
+      "belev": {
+        "name": "Белёв",
+        "current_discharge": 43.9,
+        "peak_discharge": 42.9,
+        "peak_date": "2026-12-01",
+        "trend_arrow": "→",
+        "flood_ratio": 0.97,
         "wave_arrival": {
           "earliest": "2026-12-05",
           "latest": "2026-12-07"
         },
         "source_status": "ok"
       },
-      "belev": {
-        "name": "Белёв",
-        "current_discharge": 45.7,
-        "peak_discharge": 43.9,
-        "peak_date": "2026-11-30",
+      "kaluga": {
+        "name": "Калуга",
+        "current_discharge": 139.0,
+        "peak_discharge": 133.9,
+        "peak_date": "2026-12-01",
         "trend_arrow": "↓",
-        "flood_ratio": 0.99,
+        "flood_ratio": 1.01,
         "wave_arrival": {
-          "earliest": "2026-12-04",
-          "latest": "2026-12-06"
+          "earliest": "2026-12-03",
+          "latest": "2026-12-05"
         },
         "source_status": "ok"
       },
-      "kaluga": {
-        "name": "Калуга",
-        "current_discharge": 145.9,
-        "peak_discharge": 139.0,
-        "peak_date": "2026-11-30",
+      "aleksin": {
+        "name": "Алексин",
+        "current_discharge": 144.9,
+        "peak_discharge": 138.6,
+        "peak_date": "2026-12-01",
         "trend_arrow": "↓",
-        "flood_ratio": 1.04,
+        "flood_ratio": 1.03,
         "wave_arrival": {
           "earliest": "2026-12-02",
           "latest": "2026-12-04"
         },
         "source_status": "ok"
       },
-      "aleksin": {
-        "name": "Алексин",
-        "current_discharge": 152.8,
-        "peak_discharge": 144.9,
-        "peak_date": "2026-11-30",
+      "tarusa": {
+        "name": "Таруса",
+        "current_discharge": 149.3,
+        "peak_discharge": 142.9,
+        "peak_date": "2026-12-01",
         "trend_arrow": "↓",
-        "flood_ratio": 1.07,
+        "flood_ratio": 1.03,
         "wave_arrival": {
           "earliest": "2026-12-01",
           "latest": "2026-12-03"
         },
         "source_status": "ok"
       },
-      "tarusa": {
-        "name": "Таруса",
-        "current_discharge": 157.8,
-        "peak_discharge": 149.3,
-        "peak_date": "2026-11-30",
-        "trend_arrow": "↓",
-        "flood_ratio": 1.08,
-        "wave_arrival": {
-          "earliest": "2026-11-30",
-          "latest": "2026-12-02"
-        },
-        "source_status": "ok"
-      },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": 13.7,
-        "peak_discharge": 13.4,
-        "peak_date": "2026-11-30",
+        "current_discharge": 13.4,
+        "peak_discharge": 13.3,
+        "peak_date": "2026-12-01",
         "trend_arrow": "→",
-        "flood_ratio": 1.01,
+        "flood_ratio": 1.0,
         "wave_arrival": {
-          "earliest": "2026-12-03",
-          "latest": "2026-12-06"
+          "earliest": "2026-12-04",
+          "latest": "2026-12-07"
         },
         "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
-      "earliest": "2026-12-04",
-      "latest": "2026-12-06",
+      "earliest": "2026-12-05",
+      "latest": "2026-12-07",
       "based_on": "Белёв"
     }
   },
@@ -155,7 +155,7 @@
     "flood_index": 0,
     "flood_label": "СТАБИЛЬНЫЙ",
     "flood_summary": "Морозы сдерживают таяние.",
-    "snow_depth_cm": 19.0
+    "snow_depth_cm": 18.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1233,
+  "history_count": 1234,
   "sources": {
     "ok": [
       "serpuhov.ru",
