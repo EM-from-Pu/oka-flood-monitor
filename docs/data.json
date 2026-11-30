@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:20:47.978175+00:00",
+  "generated_at": "2026-11-30T22:57:51.863559+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,20 +51,17 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": 10.2,
-        "peak_discharge": 10.0,
-        "peak_date": "2026-12-01",
-        "trend_arrow": "→",
-        "flood_ratio": 0.96,
-        "wave_arrival": {
-          "earliest": "2026-12-06",
-          "latest": "2026-12-09"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "mtsensk": {
         "name": "Мценск",
@@ -134,7 +131,7 @@
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 13.4,
-        "peak_discharge": 13.3,
+        "peak_discharge": 13.2,
         "peak_date": "2026-12-01",
         "trend_arrow": "→",
         "flood_ratio": 1.0,
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1236,
+  "history_count": 1237,
   "sources": {
     "ok": [
       "serpuhov.ru",
