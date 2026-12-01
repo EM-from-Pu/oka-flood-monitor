@@ -34617,5 +34617,33 @@
     "glofas_peak_date": "2026-12-02",
     "glofas_serpukhov_arrival": "2026-12-06–2026-12-08",
     "notes": ""
+  },
+  {
+    "datetime": "2026-12-01T08:49:51.251312+00:00",
+    "serp_level_m": 0.89,
+    "serp_level_cm": 89.0,
+    "serp_daily_change_cm": -10.0,
+    "serp_abs_m_bs": 108.43,
+    "serp_source": "ok",
+    "kim_kashira_cm": null,
+    "kim_kaluga_cm": null,
+    "kim_ryazan_cm": null,
+    "cugms_serp_change_cm": -26.0,
+    "cugms_kashira_change_cm": -26.0,
+    "cugms_review_number": 39,
+    "temp": -5.4,
+    "precip_mm": 0,
+    "snow_depth_cm": 17.0,
+    "flood_weather_index": 0,
+    "alert_level": "НОРМА",
+    "days_to_nya": null,
+    "days_to_oya": null,
+    "glofas_belev_discharge": 42.9,
+    "glofas_kaluga_discharge": 133.9,
+    "glofas_tarusa_discharge": 142.9,
+    "glofas_peak_station": "Таруса",
+    "glofas_peak_date": "2026-12-02",
+    "glofas_serpukhov_arrival": "2026-12-06–2026-12-08",
+    "notes": ""
   }
 ]
