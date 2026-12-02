@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:00:37.036220+00:00",
+  "generated_at": "2026-12-02T15:27:41.226445+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,13 +34,13 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Алексин пик 03.12, волна 4.12–6.12",
+      "value": "Таруса пик 03.12, волна 3.12–5.12",
       "color": "#10b981"
     },
     "weather": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "0/4 — —",
+      "value": "0/4 — СТАБИЛЬНЫЙ",
       "color": "#10b981"
     },
     "verdict": {
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "partial",
+    "status": "ok",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -120,23 +120,29 @@
       },
       "tarusa": {
         "name": "Таруса",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 138.3,
+        "peak_discharge": 134.8,
+        "peak_date": "2026-12-03",
+        "trend_arrow": "→",
+        "flood_ratio": 0.99,
+        "wave_arrival": {
+          "earliest": "2026-12-03",
+          "latest": "2026-12-05"
+        },
+        "source_status": "ok"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 13.1,
+        "peak_discharge": 13.0,
+        "peak_date": "2026-12-03",
+        "trend_arrow": "→",
+        "flood_ratio": 1.01,
+        "wave_arrival": {
+          "earliest": "2026-12-06",
+          "latest": "2026-12-09"
+        },
+        "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
@@ -146,10 +152,10 @@
     }
   },
   "weather": {
-    "flood_index": null,
-    "flood_label": null,
-    "flood_summary": null,
-    "snow_depth_cm": null
+    "flood_index": 0,
+    "flood_label": "СТАБИЛЬНЫЙ",
+    "flood_summary": "Морозы сдерживают таяние.",
+    "snow_depth_cm": 16.0
   },
   "kim": {
     "kashira_cm": null,
@@ -164,16 +170,15 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1243,
+  "history_count": 1244,
   "sources": {
     "ok": [
       "serpuhov.ru",
       "kim",
       "cugms(кеш)",
+      "weather",
       "glofas"
     ],
-    "failed": [
-      "weather"
-    ]
+    "failed": []
   }
 }
