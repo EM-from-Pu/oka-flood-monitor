@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:04:56.634051+00:00",
+  "generated_at": "2026-12-03T17:06:02.939937+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -94,13 +94,16 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 127.8,
+        "peak_discharge": 126.1,
+        "peak_date": "2026-12-04",
+        "trend_arrow": "→",
+        "flood_ratio": 0.99,
+        "wave_arrival": {
+          "earliest": "2026-12-06",
+          "latest": "2026-12-08"
+        },
+        "source_status": "ok"
       },
       "aleksin": {
         "name": "Алексин",
@@ -117,21 +120,18 @@
       },
       "tarusa": {
         "name": "Таруса",
-        "current_discharge": 134.8,
-        "peak_discharge": 132.3,
-        "peak_date": "2026-12-04",
-        "trend_arrow": "→",
-        "flood_ratio": 0.99,
-        "wave_arrival": {
-          "earliest": "2026-12-04",
-          "latest": "2026-12-06"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 13.0,
-        "peak_discharge": 12.9,
+        "peak_discharge": 12.8,
         "peak_date": "2026-12-04",
         "trend_arrow": "→",
         "flood_ratio": 1.02,
@@ -158,7 +158,7 @@
     "kashira_cm": null,
     "kaluga_cm": null,
     "ryazan_cm": null,
-    "api_status": "ok"
+    "api_status": "cached"
   },
   "cugms": {
     "review_number": 39,
@@ -167,11 +167,11 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1247,
+  "history_count": 1248,
   "sources": {
     "ok": [
       "serpuhov.ru",
-      "kim",
+      "kim(кеш)",
       "cugms(кеш)",
       "weather",
       "glofas"
