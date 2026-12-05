@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:22:38.498374+00:00",
+  "generated_at": "2026-12-05T13:54:24.610541+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -59,7 +59,7 @@
         "peak_discharge": 9.7,
         "peak_date": "2026-12-06",
         "trend_arrow": "→",
-        "flood_ratio": 1.01,
+        "flood_ratio": 1.02,
         "wave_arrival": {
           "earliest": "2026-12-11",
           "latest": "2026-12-14"
@@ -98,7 +98,7 @@
         "peak_discharge": 123.2,
         "peak_date": "2026-12-06",
         "trend_arrow": "→",
-        "flood_ratio": 1.0,
+        "flood_ratio": 1.01,
         "wave_arrival": {
           "earliest": "2026-12-08",
           "latest": "2026-12-10"
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1255,
+  "history_count": 1256,
   "sources": {
     "ok": [
       "serpuhov.ru",
