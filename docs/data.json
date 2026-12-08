@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:21:02.109902+00:00",
+  "generated_at": "2026-12-08T12:57:14.550284+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -94,16 +94,13 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 121.2,
-        "peak_discharge": 120.3,
-        "peak_date": "2026-12-09",
-        "trend_arrow": "→",
-        "flood_ratio": 1.02,
-        "wave_arrival": {
-          "earliest": "2026-12-11",
-          "latest": "2026-12-13"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "aleksin": {
         "name": "Алексин",
@@ -134,10 +131,10 @@
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 12.4,
-        "peak_discharge": 12.3,
+        "peak_discharge": 12.4,
         "peak_date": "2026-12-09",
         "trend_arrow": "→",
-        "flood_ratio": 1.03,
+        "flood_ratio": 1.02,
         "wave_arrival": {
           "earliest": "2026-12-12",
           "latest": "2026-12-15"
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1269,
+  "history_count": 1270,
   "sources": {
     "ok": [
       "serpuhov.ru",
