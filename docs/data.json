@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:35:07.408710+00:00",
+  "generated_at": "2026-12-11T17:49:40.026114+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "partial",
+    "status": "ok",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -133,13 +133,16 @@
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 12.1,
+        "peak_discharge": 12.0,
+        "peak_date": "2026-12-12",
+        "trend_arrow": "→",
+        "flood_ratio": 1.02,
+        "wave_arrival": {
+          "earliest": "2026-12-15",
+          "latest": "2026-12-18"
+        },
+        "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
@@ -158,7 +161,7 @@
     "kashira_cm": null,
     "kaluga_cm": null,
     "ryazan_cm": null,
-    "api_status": "cached"
+    "api_status": "ok"
   },
   "cugms": {
     "review_number": 39,
@@ -167,11 +170,11 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1284,
+  "history_count": 1285,
   "sources": {
     "ok": [
       "serpuhov.ru",
-      "kim(кеш)",
+      "kim",
       "cugms(кеш)",
       "weather",
       "glofas"
