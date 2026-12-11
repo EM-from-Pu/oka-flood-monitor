@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:30:38.051981+00:00",
+  "generated_at": "2026-12-11T09:35:07.408710+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Алексин пик 12.12, волна 13.12–15.12",
+      "value": "Белёв пик 12.12, волна 16.12–18.12",
       "color": "#10b981"
     },
     "weather": {
@@ -81,13 +81,16 @@
       },
       "belev": {
         "name": "Белёв",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 39.8,
+        "peak_discharge": 39.6,
+        "peak_date": "2026-12-12",
+        "trend_arrow": "→",
+        "flood_ratio": 1.01,
+        "wave_arrival": {
+          "earliest": "2026-12-16",
+          "latest": "2026-12-18"
+        },
+        "source_status": "ok"
       },
       "kaluga": {
         "name": "Калуга",
@@ -117,6 +120,19 @@
       },
       "tarusa": {
         "name": "Таруса",
+        "current_discharge": 124.0,
+        "peak_discharge": 123.2,
+        "peak_date": "2026-12-12",
+        "trend_arrow": "→",
+        "flood_ratio": 1.01,
+        "wave_arrival": {
+          "earliest": "2026-12-12",
+          "latest": "2026-12-14"
+        },
+        "source_status": "ok"
+      },
+      "kozelsk": {
+        "name": "Козельск (Жиздра)",
         "current_discharge": null,
         "peak_discharge": null,
         "peak_date": null,
@@ -124,25 +140,12 @@
         "flood_ratio": null,
         "wave_arrival": null,
         "source_status": "unavailable"
-      },
-      "kozelsk": {
-        "name": "Козельск (Жиздра)",
-        "current_discharge": 12.1,
-        "peak_discharge": 12.0,
-        "peak_date": "2026-12-12",
-        "trend_arrow": "→",
-        "flood_ratio": 1.02,
-        "wave_arrival": {
-          "earliest": "2026-12-15",
-          "latest": "2026-12-18"
-        },
-        "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
-      "earliest": "2026-12-13",
-      "latest": "2026-12-15",
-      "based_on": "Алексин"
+      "earliest": "2026-12-16",
+      "latest": "2026-12-18",
+      "based_on": "Белёв"
     }
   },
   "weather": {
@@ -155,7 +158,7 @@
     "kashira_cm": null,
     "kaluga_cm": null,
     "ryazan_cm": null,
-    "api_status": "ok"
+    "api_status": "cached"
   },
   "cugms": {
     "review_number": 39,
@@ -164,11 +167,11 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1283,
+  "history_count": 1284,
   "sources": {
     "ok": [
       "serpuhov.ru",
-      "kim",
+      "kim(кеш)",
       "cugms(кеш)",
       "weather",
       "glofas"
