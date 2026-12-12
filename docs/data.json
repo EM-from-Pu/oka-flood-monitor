@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:30:04.236623+00:00",
+  "generated_at": "2026-12-12T10:00:29.917620+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -94,16 +94,13 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 117.8,
-        "peak_discharge": 117.3,
-        "peak_date": "2026-12-13",
-        "trend_arrow": "→",
-        "flood_ratio": 1.01,
-        "wave_arrival": {
-          "earliest": "2026-12-15",
-          "latest": "2026-12-17"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "aleksin": {
         "name": "Алексин",
@@ -155,7 +152,7 @@
     "flood_index": 1,
     "flood_label": "УМЕРЕННЫЙ",
     "flood_summary": "Незначительное таяние. Ночные заморозки сдерживают.",
-    "snow_depth_cm": 25.0
+    "snow_depth_cm": 24.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1288,
+  "history_count": 1289,
   "sources": {
     "ok": [
       "serpuhov.ru",
