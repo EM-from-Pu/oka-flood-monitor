@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:08:13.161174+00:00",
+  "generated_at": "2026-12-15T11:54:12.549422+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -155,7 +155,7 @@
     "flood_index": 2,
     "flood_label": "ПОВЫШЕННЫЙ",
     "flood_summary": "Снег тает, осадки умеренные. Следим.",
-    "snow_depth_cm": 31.0
+    "snow_depth_cm": 33.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1302,
+  "history_count": 1303,
   "sources": {
     "ok": [
       "serpuhov.ru",
