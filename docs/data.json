@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:22:22.632485+00:00",
+  "generated_at": "2026-12-16T00:49:21.796536+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -38,10 +38,10 @@
       "color": "#10b981"
     },
     "weather": {
-      "zone": "watch",
-      "label": "ПОВЫШЕННЫЙ",
-      "value": "2/4 — ПОВЫШЕННЫЙ",
-      "color": "#f59e0b"
+      "zone": "safe",
+      "label": "НОРМА",
+      "value": "1/4 — УМЕРЕННЫЙ",
+      "color": "#10b981"
     },
     "verdict": {
       "zone": "safe",
@@ -68,7 +68,7 @@
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 14.3,
+        "current_discharge": 14.2,
         "peak_discharge": 25.6,
         "peak_date": "2026-12-27",
         "trend_arrow": "→",
@@ -81,7 +81,7 @@
       },
       "belev": {
         "name": "Белёв",
-        "current_discharge": 30.9,
+        "current_discharge": 30.8,
         "peak_discharge": 83.7,
         "peak_date": "2026-12-27",
         "trend_arrow": "→",
@@ -94,7 +94,7 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 104.0,
+        "current_discharge": 103.5,
         "peak_discharge": 210.8,
         "peak_date": "2026-12-28",
         "trend_arrow": "→",
@@ -107,7 +107,7 @@
       },
       "aleksin": {
         "name": "Алексин",
-        "current_discharge": 102.0,
+        "current_discharge": 101.8,
         "peak_discharge": 204.6,
         "peak_date": "2026-12-29",
         "trend_arrow": "→",
@@ -120,7 +120,7 @@
       },
       "tarusa": {
         "name": "Таруса",
-        "current_discharge": 103.7,
+        "current_discharge": 103.5,
         "peak_discharge": 207.4,
         "peak_date": "2026-12-29",
         "trend_arrow": "→",
@@ -133,7 +133,7 @@
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": 15.0,
+        "current_discharge": 14.9,
         "peak_discharge": 30.1,
         "peak_date": "2026-12-27",
         "trend_arrow": "→",
@@ -152,10 +152,10 @@
     }
   },
   "weather": {
-    "flood_index": 2,
-    "flood_label": "ПОВЫШЕННЫЙ",
-    "flood_summary": "Снег тает, осадки умеренные. Следим.",
-    "snow_depth_cm": 33.0
+    "flood_index": 1,
+    "flood_label": "УМЕРЕННЫЙ",
+    "flood_summary": "Незначительное таяние. Ночные заморозки сдерживают.",
+    "snow_depth_cm": 32.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1305,
+  "history_count": 1306,
   "sources": {
     "ok": [
       "serpuhov.ru",
