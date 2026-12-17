@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:37:11.688018+00:00",
+  "generated_at": "2026-12-17T22:40:19.444288+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -38,20 +38,20 @@
       "color": "#10b981"
     },
     "weather": {
-      "zone": "watch",
-      "label": "ПОВЫШЕННЫЙ",
-      "value": "2/4 — ПОВЫШЕННЫЙ",
-      "color": "#f59e0b"
+      "zone": "danger",
+      "label": "КРИТИЧЕСКИЙ",
+      "value": "4/4 — КРИТИЧЕСКИЙ",
+      "color": "#ef4444"
     },
     "verdict": {
-      "zone": "safe",
-      "label": "🟢 РЕЖИМ: НОРМА",
-      "color": "#10b981",
-      "emoji": "🟢"
+      "zone": "watch",
+      "label": "🟡 РЕЖИМ: БДИТЕЛЬНОСТЬ",
+      "color": "#f59e0b",
+      "emoji": "🟡"
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -133,16 +133,13 @@
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": 14.8,
-        "peak_discharge": 29.9,
-        "peak_date": "2026-12-31",
-        "trend_arrow": "→",
-        "flood_ratio": 0.99,
-        "wave_arrival": {
-          "earliest": "2027-01-03",
-          "latest": "2027-01-06"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       }
     },
     "wave_arrival_serpukhov": {
@@ -152,9 +149,9 @@
     }
   },
   "weather": {
-    "flood_index": 2,
-    "flood_label": "ПОВЫШЕННЫЙ",
-    "flood_summary": "Снег тает, осадки умеренные. Следим.",
+    "flood_index": 4,
+    "flood_label": "КРИТИЧЕСКИЙ",
+    "flood_summary": "Активное таяние, осадки (5 мм), снег 32 см, тёплые ночи (Tmin > 0°C, 4 из 8). Максимально быстрый рост уровня",
     "snow_depth_cm": 32.0
   },
   "kim": {
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1318,
+  "history_count": 1319,
   "sources": {
     "ok": [
       "serpuhov.ru",
