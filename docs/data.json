@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:51:58.932838+00:00",
+  "generated_at": "2026-12-18T15:58:25.236664+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Белёв пик 31.12, волна 4.01–6.01",
+      "value": "Белёв пик 27.12, волна 31.12–2.01",
       "color": "#10b981"
     },
     "weather": {
@@ -56,39 +56,39 @@
       "orel": {
         "name": "Орёл",
         "current_discharge": 3.1,
-        "peak_discharge": 35.6,
-        "peak_date": "2026-12-29",
+        "peak_discharge": 16.9,
+        "peak_date": "2027-01-02",
         "trend_arrow": "→",
-        "flood_ratio": 0.87,
+        "flood_ratio": 0.94,
         "wave_arrival": {
-          "earliest": "2027-01-03",
-          "latest": "2027-01-06"
+          "earliest": "2027-01-07",
+          "latest": "2027-01-10"
         },
         "source_status": "ok"
       },
       "mtsensk": {
         "name": "Мценск",
         "current_discharge": 14.2,
-        "peak_discharge": 26.2,
-        "peak_date": "2026-12-31",
+        "peak_discharge": 16.3,
+        "peak_date": "2026-12-26",
         "trend_arrow": "→",
-        "flood_ratio": 1.0,
+        "flood_ratio": 1.01,
         "wave_arrival": {
-          "earliest": "2027-01-05",
-          "latest": "2027-01-07"
+          "earliest": "2026-12-31",
+          "latest": "2027-01-02"
         },
         "source_status": "ok"
       },
       "belev": {
         "name": "Белёв",
         "current_discharge": 30.6,
-        "peak_discharge": 87.5,
-        "peak_date": "2026-12-31",
+        "peak_discharge": 45.9,
+        "peak_date": "2026-12-27",
         "trend_arrow": "→",
-        "flood_ratio": 0.98,
+        "flood_ratio": 0.99,
         "wave_arrival": {
-          "earliest": "2027-01-04",
-          "latest": "2027-01-06"
+          "earliest": "2026-12-31",
+          "latest": "2027-01-02"
         },
         "source_status": "ok"
       },
@@ -105,46 +105,46 @@
       "aleksin": {
         "name": "Алексин",
         "current_discharge": 101.1,
-        "peak_discharge": 227.0,
-        "peak_date": "2027-01-01",
+        "peak_discharge": 134.8,
+        "peak_date": "2026-12-29",
         "trend_arrow": "→",
-        "flood_ratio": 0.98,
+        "flood_ratio": 0.99,
         "wave_arrival": {
-          "earliest": "2027-01-02",
-          "latest": "2027-01-04"
+          "earliest": "2026-12-30",
+          "latest": "2027-01-01"
         },
         "source_status": "ok"
       },
       "tarusa": {
         "name": "Таруса",
         "current_discharge": 102.8,
-        "peak_discharge": 224.9,
-        "peak_date": "2027-01-01",
+        "peak_discharge": 135.8,
+        "peak_date": "2026-12-29",
         "trend_arrow": "→",
-        "flood_ratio": 0.98,
+        "flood_ratio": 0.99,
         "wave_arrival": {
-          "earliest": "2027-01-01",
-          "latest": "2027-01-03"
+          "earliest": "2026-12-29",
+          "latest": "2026-12-31"
         },
         "source_status": "ok"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 14.8,
-        "peak_discharge": 29.9,
-        "peak_date": "2026-12-31",
+        "peak_discharge": 19.9,
+        "peak_date": "2026-12-27",
         "trend_arrow": "→",
-        "flood_ratio": 1.0,
+        "flood_ratio": 0.98,
         "wave_arrival": {
-          "earliest": "2027-01-03",
-          "latest": "2027-01-06"
+          "earliest": "2026-12-30",
+          "latest": "2027-01-02"
         },
         "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
-      "earliest": "2027-01-04",
-      "latest": "2027-01-06",
+      "earliest": "2026-12-31",
+      "latest": "2027-01-02",
       "based_on": "Белёв"
     }
   },
@@ -167,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1321,
+  "history_count": 1322,
   "sources": {
     "ok": [
       "serpuhov.ru",
