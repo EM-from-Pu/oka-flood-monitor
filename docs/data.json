@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:35:31.669242+00:00",
+  "generated_at": "2026-12-21T12:25:52.451476+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -56,13 +56,13 @@
       "orel": {
         "name": "Орёл",
         "current_discharge": 2.9,
-        "peak_discharge": 8.2,
-        "peak_date": "2027-01-05",
+        "peak_discharge": 4.4,
+        "peak_date": "2026-12-25",
         "trend_arrow": "→",
-        "flood_ratio": 0.6,
+        "flood_ratio": 0.44,
         "wave_arrival": {
-          "earliest": "2027-01-10",
-          "latest": "2027-01-13"
+          "earliest": "2026-12-30",
+          "latest": "2027-01-02"
         },
         "source_status": "ok"
       },
@@ -70,48 +70,48 @@
         "name": "Мценск",
         "current_discharge": 14.1,
         "peak_discharge": 14.1,
-        "peak_date": "2026-12-24",
+        "peak_date": "2026-12-23",
         "trend_arrow": "→",
-        "flood_ratio": 0.99,
+        "flood_ratio": 0.97,
         "wave_arrival": {
-          "earliest": "2026-12-29",
-          "latest": "2026-12-31"
+          "earliest": "2026-12-28",
+          "latest": "2026-12-30"
         },
         "source_status": "ok"
       },
       "belev": {
         "name": "Белёв",
         "current_discharge": 30.2,
-        "peak_discharge": 34.7,
-        "peak_date": "2027-01-05",
+        "peak_discharge": 33.2,
+        "peak_date": "2026-12-26",
         "trend_arrow": "→",
-        "flood_ratio": 0.93,
-        "wave_arrival": {
-          "earliest": "2027-01-09",
-          "latest": "2027-01-11"
-        },
-        "source_status": "ok"
-      },
-      "kaluga": {
-        "name": "Калуга",
-        "current_discharge": 101.8,
-        "peak_discharge": 105.4,
-        "peak_date": "2026-12-28",
-        "trend_arrow": "→",
-        "flood_ratio": 0.95,
+        "flood_ratio": 0.87,
         "wave_arrival": {
           "earliest": "2026-12-30",
           "latest": "2027-01-01"
         },
         "source_status": "ok"
       },
+      "kaluga": {
+        "name": "Калуга",
+        "current_discharge": 101.8,
+        "peak_discharge": 114.6,
+        "peak_date": "2027-01-05",
+        "trend_arrow": "→",
+        "flood_ratio": 0.93,
+        "wave_arrival": {
+          "earliest": "2027-01-07",
+          "latest": "2027-01-09"
+        },
+        "source_status": "ok"
+      },
       "aleksin": {
         "name": "Алексин",
         "current_discharge": 100.2,
-        "peak_discharge": 104.4,
+        "peak_discharge": 112.0,
         "peak_date": "2027-01-05",
         "trend_arrow": "→",
-        "flood_ratio": 0.96,
+        "flood_ratio": 0.94,
         "wave_arrival": {
           "earliest": "2027-01-06",
           "latest": "2027-01-08"
@@ -121,10 +121,10 @@
       "tarusa": {
         "name": "Таруса",
         "current_discharge": 101.8,
-        "peak_discharge": 106.7,
+        "peak_discharge": 113.3,
         "peak_date": "2027-01-05",
         "trend_arrow": "→",
-        "flood_ratio": 0.96,
+        "flood_ratio": 0.95,
         "wave_arrival": {
           "earliest": "2027-01-05",
           "latest": "2027-01-07"
@@ -134,20 +134,20 @@
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 14.7,
-        "peak_discharge": 15.4,
-        "peak_date": "2026-12-26",
+        "peak_discharge": 16.5,
+        "peak_date": "2027-01-03",
         "trend_arrow": "→",
-        "flood_ratio": 0.96,
+        "flood_ratio": 0.95,
         "wave_arrival": {
-          "earliest": "2026-12-29",
-          "latest": "2027-01-01"
+          "earliest": "2027-01-06",
+          "latest": "2027-01-09"
         },
         "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
-      "earliest": "2027-01-09",
-      "latest": "2027-01-11",
+      "earliest": "2026-12-30",
+      "latest": "2027-01-01",
       "based_on": "Белёв"
     }
   },
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1335,
+  "history_count": 1336,
   "sources": {
     "ok": [
       "serpuhov.ru",
