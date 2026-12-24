@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:29:19.576829+00:00",
+  "generated_at": "2026-12-24T11:59:50.476560+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Таруса пик 06.01, волна 6.01–8.01",
+      "value": "Алексин пик 05.01, волна 6.01–8.01",
       "color": "#10b981"
     },
     "weather": {
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -94,16 +94,13 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 102.8,
-        "peak_discharge": 130.5,
-        "peak_date": "2027-01-05",
-        "trend_arrow": "→",
-        "flood_ratio": 0.93,
-        "wave_arrival": {
-          "earliest": "2027-01-07",
-          "latest": "2027-01-09"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "aleksin": {
         "name": "Алексин",
@@ -120,16 +117,13 @@
       },
       "tarusa": {
         "name": "Таруса",
-        "current_discharge": 102.0,
-        "peak_discharge": 122.4,
-        "peak_date": "2027-01-06",
-        "trend_arrow": "→",
-        "flood_ratio": 0.94,
-        "wave_arrival": {
-          "earliest": "2027-01-06",
-          "latest": "2027-01-08"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
@@ -170,7 +164,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1350,
+  "history_count": 1351,
   "sources": {
     "ok": [
       "serpuhov.ru",
