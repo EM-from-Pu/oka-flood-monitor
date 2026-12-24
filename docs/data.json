@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:30:28.029350+00:00",
+  "generated_at": "2026-12-24T23:21:09.283613+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -68,16 +68,13 @@
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 14.0,
-        "peak_discharge": 17.0,
-        "peak_date": "2027-01-08",
-        "trend_arrow": "→",
-        "flood_ratio": 0.93,
-        "wave_arrival": {
-          "earliest": "2027-01-13",
-          "latest": "2027-01-15"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "belev": {
         "name": "Белёв",
@@ -107,16 +104,13 @@
       },
       "aleksin": {
         "name": "Алексин",
-        "current_discharge": 100.6,
-        "peak_discharge": 118.1,
-        "peak_date": "2027-01-08",
-        "trend_arrow": "→",
-        "flood_ratio": 0.92,
-        "wave_arrival": {
-          "earliest": "2027-01-09",
-          "latest": "2027-01-11"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "tarusa": {
         "name": "Таруса",
@@ -170,7 +164,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1353,
+  "history_count": 1354,
   "sources": {
     "ok": [
       "serpuhov.ru",
