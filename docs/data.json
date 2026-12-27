@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:38:10.802878+00:00",
+  "generated_at": "2026-12-27T08:28:00.012624+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Таруса пик 10.01, волна 10.01–12.01",
+      "value": "Таруса пик 08.01, волна 8.01–10.01",
       "color": "#10b981"
     },
     "weather": {
@@ -51,15 +51,15 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": 4.0,
+        "current_discharge": 3.6,
         "peak_discharge": 15.5,
         "peak_date": "2027-01-07",
-        "trend_arrow": "↑",
-        "flood_ratio": 0.55,
+        "trend_arrow": "→",
+        "flood_ratio": 0.49,
         "wave_arrival": {
           "earliest": "2027-01-12",
           "latest": "2027-01-15"
@@ -68,21 +68,21 @@
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 14.2,
-        "peak_discharge": 18.5,
-        "peak_date": "2027-01-08",
+        "current_discharge": 14.1,
+        "peak_discharge": 18.1,
+        "peak_date": "2027-01-07",
         "trend_arrow": "→",
-        "flood_ratio": 0.98,
+        "flood_ratio": 0.97,
         "wave_arrival": {
-          "earliest": "2027-01-13",
-          "latest": "2027-01-15"
+          "earliest": "2027-01-12",
+          "latest": "2027-01-14"
         },
         "source_status": "ok"
       },
       "belev": {
         "name": "Белёв",
-        "current_discharge": 32.6,
-        "peak_discharge": 60.1,
+        "current_discharge": 32.4,
+        "peak_discharge": 53.6,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
         "flood_ratio": 0.9,
@@ -94,53 +94,50 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 104.4,
-        "peak_discharge": 183.5,
-        "peak_date": "2027-01-10",
-        "trend_arrow": "→",
-        "flood_ratio": 0.93,
-        "wave_arrival": {
-          "earliest": "2027-01-12",
-          "latest": "2027-01-14"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "aleksin": {
         "name": "Алексин",
-        "current_discharge": 101.6,
-        "peak_discharge": 177.7,
-        "peak_date": "2027-01-10",
+        "current_discharge": 103.0,
+        "peak_discharge": 132.7,
+        "peak_date": "2027-01-07",
         "trend_arrow": "→",
-        "flood_ratio": 0.93,
+        "flood_ratio": 0.95,
         "wave_arrival": {
-          "earliest": "2027-01-11",
-          "latest": "2027-01-13"
+          "earliest": "2027-01-08",
+          "latest": "2027-01-10"
         },
         "source_status": "ok"
       },
       "tarusa": {
         "name": "Таруса",
-        "current_discharge": 103.0,
-        "peak_discharge": 175.2,
-        "peak_date": "2027-01-10",
+        "current_discharge": 104.0,
+        "peak_discharge": 132.3,
+        "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.94,
+        "flood_ratio": 0.95,
         "wave_arrival": {
-          "earliest": "2027-01-10",
-          "latest": "2027-01-12"
+          "earliest": "2027-01-08",
+          "latest": "2027-01-10"
         },
         "source_status": "ok"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 15.5,
-        "peak_discharge": 29.7,
-        "peak_date": "2027-01-09",
+        "peak_discharge": 23.4,
+        "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.96,
+        "flood_ratio": 1.01,
         "wave_arrival": {
-          "earliest": "2027-01-12",
-          "latest": "2027-01-15"
+          "earliest": "2027-01-11",
+          "latest": "2027-01-14"
         },
         "source_status": "ok"
       }
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1364,
+  "history_count": 1365,
   "sources": {
     "ok": [
       "serpuhov.ru",
