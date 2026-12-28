@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:46:07.724060+00:00",
+  "generated_at": "2026-12-28T20:25:01.998231+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -40,7 +40,7 @@
     "weather": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "0/4 — СТАБИЛЬНЫЙ",
+      "value": "1/4 — УМЕРЕННЫЙ",
       "color": "#10b981"
     },
     "verdict": {
@@ -51,7 +51,7 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
@@ -133,16 +133,13 @@
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": 15.2,
-        "peak_discharge": 35.1,
-        "peak_date": "2027-01-07",
-        "trend_arrow": "→",
-        "flood_ratio": 0.91,
-        "wave_arrival": {
-          "earliest": "2027-01-10",
-          "latest": "2027-01-13"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       }
     },
     "wave_arrival_serpukhov": {
@@ -152,10 +149,10 @@
     }
   },
   "weather": {
-    "flood_index": 0,
-    "flood_label": "СТАБИЛЬНЫЙ",
-    "flood_summary": "Морозы сдерживают таяние.",
-    "snow_depth_cm": 12.0
+    "flood_index": 1,
+    "flood_label": "УМЕРЕННЫЙ",
+    "flood_summary": "Незначительное таяние. Ночные заморозки сдерживают.",
+    "snow_depth_cm": 11.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1371,
+  "history_count": 1372,
   "sources": {
     "ok": [
       "serpuhov.ru",
