@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:46:31.531613+00:00",
+  "generated_at": "2026-12-28T09:30:08.934427+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,13 +34,13 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Калуга пик 08.01, волна 10.01–12.01",
+      "value": "Таруса пик 08.01, волна 8.01–10.01",
       "color": "#10b981"
     },
     "weather": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "1/4 — УМЕРЕННЫЙ",
+      "value": "0/4 — СТАБИЛЬНЫЙ",
       "color": "#10b981"
     },
     "verdict": {
@@ -51,15 +51,15 @@
     }
   },
   "glofas": {
-    "status": "ok",
+    "status": "partial",
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": 3.6,
+        "current_discharge": 3.3,
         "peak_discharge": 117.0,
         "peak_date": "2027-01-05",
-        "trend_arrow": "→",
-        "flood_ratio": 0.42,
+        "trend_arrow": "↓",
+        "flood_ratio": 0.37,
         "wave_arrival": {
           "earliest": "2027-01-10",
           "latest": "2027-01-13"
@@ -68,24 +68,21 @@
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 14.1,
-        "peak_discharge": 28.8,
-        "peak_date": "2027-01-07",
-        "trend_arrow": "→",
-        "flood_ratio": 0.94,
-        "wave_arrival": {
-          "earliest": "2027-01-12",
-          "latest": "2027-01-14"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "belev": {
         "name": "Белёв",
-        "current_discharge": 32.4,
+        "current_discharge": 31.7,
         "peak_discharge": 169.6,
         "peak_date": "2027-01-07",
         "trend_arrow": "→",
-        "flood_ratio": 0.84,
+        "flood_ratio": 0.82,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-13"
@@ -94,11 +91,11 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": 106.7,
+        "current_discharge": 107.6,
         "peak_discharge": 301.7,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.91,
+        "flood_ratio": 0.93,
         "wave_arrival": {
           "earliest": "2027-01-10",
           "latest": "2027-01-12"
@@ -107,37 +104,37 @@
       },
       "aleksin": {
         "name": "Алексин",
-        "current_discharge": 103.0,
-        "peak_discharge": 288.7,
-        "peak_date": "2027-01-09",
+        "current_discharge": 104.7,
+        "peak_discharge": 288.1,
+        "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.9,
-        "wave_arrival": {
-          "earliest": "2027-01-10",
-          "latest": "2027-01-12"
-        },
-        "source_status": "ok"
-      },
-      "tarusa": {
-        "name": "Таруса",
-        "current_discharge": 104.0,
-        "peak_discharge": 294.8,
-        "peak_date": "2027-01-09",
-        "trend_arrow": "→",
-        "flood_ratio": 0.9,
+        "flood_ratio": 0.93,
         "wave_arrival": {
           "earliest": "2027-01-09",
           "latest": "2027-01-11"
         },
         "source_status": "ok"
       },
+      "tarusa": {
+        "name": "Таруса",
+        "current_discharge": 105.7,
+        "peak_discharge": 272.5,
+        "peak_date": "2027-01-08",
+        "trend_arrow": "→",
+        "flood_ratio": 0.93,
+        "wave_arrival": {
+          "earliest": "2027-01-08",
+          "latest": "2027-01-10"
+        },
+        "source_status": "ok"
+      },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": 15.5,
+        "current_discharge": 15.2,
         "peak_discharge": 35.4,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.92,
+        "flood_ratio": 0.95,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-14"
@@ -152,10 +149,10 @@
     }
   },
   "weather": {
-    "flood_index": 1,
-    "flood_label": "УМЕРЕННЫЙ",
-    "flood_summary": "Незначительное таяние. Ночные заморозки сдерживают.",
-    "snow_depth_cm": 10.0
+    "flood_index": 0,
+    "flood_label": "СТАБИЛЬНЫЙ",
+    "flood_summary": "Морозы сдерживают таяние.",
+    "snow_depth_cm": 11.0
   },
   "kim": {
     "kashira_cm": null,
@@ -170,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1369,
+  "history_count": 1370,
   "sources": {
     "ok": [
       "serpuhov.ru",
