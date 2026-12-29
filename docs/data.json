@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:10:05.488001+00:00",
+  "generated_at": "2026-12-29T09:15:44.106044+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -170,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1374,
+  "history_count": 1375,
   "sources": {
     "ok": [
       "serpuhov.ru",
