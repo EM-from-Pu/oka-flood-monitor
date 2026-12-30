@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:21:29.219836+00:00",
+  "generated_at": "2026-12-30T21:08:03.274166+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -51,17 +51,20 @@
     }
   },
   "glofas": {
-    "status": "partial",
+    "status": "ok",
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 3.0,
+        "peak_discharge": 21.0,
+        "peak_date": "2027-01-06",
+        "trend_arrow": "→",
+        "flood_ratio": 0.27,
+        "wave_arrival": {
+          "earliest": "2027-01-11",
+          "latest": "2027-01-14"
+        },
+        "source_status": "ok"
       },
       "mtsensk": {
         "name": "Мценск",
@@ -130,13 +133,16 @@
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 14.8,
+        "peak_discharge": 28.6,
+        "peak_date": "2027-01-08",
+        "trend_arrow": "→",
+        "flood_ratio": 0.8,
+        "wave_arrival": {
+          "earliest": "2027-01-11",
+          "latest": "2027-01-14"
+        },
+        "source_status": "ok"
       }
     },
     "wave_arrival_serpukhov": {
@@ -164,7 +170,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1382,
+  "history_count": 1383,
   "sources": {
     "ok": [
       "serpuhov.ru",
