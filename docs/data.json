@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:59:32.157379+00:00",
+  "generated_at": "2027-01-01T09:29:08.899066+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -34,7 +34,7 @@
     "glofas": {
       "zone": "safe",
       "label": "НОРМА",
-      "value": "Таруса пик 10.01, волна 10.01–12.01",
+      "value": "Алексин пик 10.01, волна 11.01–13.01",
       "color": "#10b981"
     },
     "weather": {
@@ -55,20 +55,17 @@
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": 2.9,
-        "peak_discharge": 12.0,
-        "peak_date": "2027-01-07",
-        "trend_arrow": "→",
-        "flood_ratio": 0.34,
-        "wave_arrival": {
-          "earliest": "2027-01-12",
-          "latest": "2027-01-15"
-        },
-        "source_status": "ok"
+        "current_discharge": null,
+        "peak_discharge": null,
+        "peak_date": null,
+        "trend_arrow": "?",
+        "flood_ratio": null,
+        "wave_arrival": null,
+        "source_status": "unavailable"
       },
       "mtsensk": {
         "name": "Мценск",
-        "current_discharge": 13.9,
+        "current_discharge": 13.8,
         "peak_discharge": 15.9,
         "peak_date": "2027-01-07",
         "trend_arrow": "→",
@@ -81,11 +78,11 @@
       },
       "belev": {
         "name": "Белёв",
-        "current_discharge": 30.1,
+        "current_discharge": 29.9,
         "peak_discharge": 49.6,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.8,
+        "flood_ratio": 0.79,
         "wave_arrival": {
           "earliest": "2027-01-12",
           "latest": "2027-01-14"
@@ -94,16 +91,32 @@
       },
       "kaluga": {
         "name": "Калуга",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 102.8,
+        "peak_discharge": 154.6,
+        "peak_date": "2027-01-09",
+        "trend_arrow": "→",
+        "flood_ratio": 0.84,
+        "wave_arrival": {
+          "earliest": "2027-01-11",
+          "latest": "2027-01-13"
+        },
+        "source_status": "ok"
       },
       "aleksin": {
         "name": "Алексин",
+        "current_discharge": 101.3,
+        "peak_discharge": 151.8,
+        "peak_date": "2027-01-10",
+        "trend_arrow": "→",
+        "flood_ratio": 0.85,
+        "wave_arrival": {
+          "earliest": "2027-01-11",
+          "latest": "2027-01-13"
+        },
+        "source_status": "ok"
+      },
+      "tarusa": {
+        "name": "Таруса",
         "current_discharge": null,
         "peak_discharge": null,
         "peak_date": null,
@@ -111,19 +124,6 @@
         "flood_ratio": null,
         "wave_arrival": null,
         "source_status": "unavailable"
-      },
-      "tarusa": {
-        "name": "Таруса",
-        "current_discharge": 104.9,
-        "peak_discharge": 152.5,
-        "peak_date": "2027-01-10",
-        "trend_arrow": "→",
-        "flood_ratio": 0.86,
-        "wave_arrival": {
-          "earliest": "2027-01-10",
-          "latest": "2027-01-12"
-        },
-        "source_status": "ok"
       },
       "kozelsk": {
         "name": "Козельск (Жиздра)",
@@ -131,7 +131,7 @@
         "peak_discharge": 27.4,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.82,
+        "flood_ratio": 0.85,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-14"
@@ -149,7 +149,7 @@
     "flood_index": 1,
     "flood_label": "УМЕРЕННЫЙ",
     "flood_summary": "Незначительное таяние. Ночные заморозки сдерживают.",
-    "snow_depth_cm": 14.0
+    "snow_depth_cm": 13.0
   },
   "kim": {
     "kashira_cm": null,
@@ -164,7 +164,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1389,
+  "history_count": 1390,
   "sources": {
     "ok": [
       "serpuhov.ru",
