@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:29:08.899066+00:00",
+  "generated_at": "2027-01-01T13:17:12.085858+00:00",
   "serpuhov": {
     "level_cm": 89.0,
     "level_m": 0.89,
@@ -55,18 +55,21 @@
     "stations": {
       "orel": {
         "name": "Орёл",
-        "current_discharge": null,
-        "peak_discharge": null,
-        "peak_date": null,
-        "trend_arrow": "?",
-        "flood_ratio": null,
-        "wave_arrival": null,
-        "source_status": "unavailable"
+        "current_discharge": 3.0,
+        "peak_discharge": 15.0,
+        "peak_date": "2027-01-07",
+        "trend_arrow": "→",
+        "flood_ratio": 0.32,
+        "wave_arrival": {
+          "earliest": "2027-01-12",
+          "latest": "2027-01-15"
+        },
+        "source_status": "ok"
       },
       "mtsensk": {
         "name": "Мценск",
         "current_discharge": 13.8,
-        "peak_discharge": 15.9,
+        "peak_discharge": 16.6,
         "peak_date": "2027-01-07",
         "trend_arrow": "→",
         "flood_ratio": 0.98,
@@ -79,10 +82,10 @@
       "belev": {
         "name": "Белёв",
         "current_discharge": 29.9,
-        "peak_discharge": 49.6,
+        "peak_discharge": 55.5,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.79,
+        "flood_ratio": 0.78,
         "wave_arrival": {
           "earliest": "2027-01-12",
           "latest": "2027-01-14"
@@ -92,10 +95,10 @@
       "kaluga": {
         "name": "Калуга",
         "current_discharge": 102.8,
-        "peak_discharge": 154.6,
+        "peak_discharge": 175.2,
         "peak_date": "2027-01-09",
         "trend_arrow": "→",
-        "flood_ratio": 0.84,
+        "flood_ratio": 0.82,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-13"
@@ -105,10 +108,10 @@
       "aleksin": {
         "name": "Алексин",
         "current_discharge": 101.3,
-        "peak_discharge": 151.8,
+        "peak_discharge": 172.4,
         "peak_date": "2027-01-10",
         "trend_arrow": "→",
-        "flood_ratio": 0.85,
+        "flood_ratio": 0.83,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-13"
@@ -128,10 +131,10 @@
       "kozelsk": {
         "name": "Козельск (Жиздра)",
         "current_discharge": 14.7,
-        "peak_discharge": 27.4,
+        "peak_discharge": 31.1,
         "peak_date": "2027-01-08",
         "trend_arrow": "→",
-        "flood_ratio": 0.85,
+        "flood_ratio": 0.81,
         "wave_arrival": {
           "earliest": "2027-01-11",
           "latest": "2027-01-14"
@@ -164,7 +167,7 @@
     "forecast_text": "Прогноз не найден в тексте обзора",
     "source_status": "cached"
   },
-  "history_count": 1390,
+  "history_count": 1391,
   "sources": {
     "ok": [
       "serpuhov.ru",
